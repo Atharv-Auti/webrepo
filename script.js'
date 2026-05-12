@@ -1,0 +1,5 @@
+const alertBtn = document.getElementById("alertBtn");
+
+alertBtn.addEventListener("click", () => {
+  alert("Hello! Welcome to the website.");
+});
